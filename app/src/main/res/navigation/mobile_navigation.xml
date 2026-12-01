@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/loginFragment">
+
+    <fragment android:id="@+id/loginFragment" android:name="com.skillsharing.app.ui.LoginFragment" android:label="Sign in">
+        <action android:id="@+id/action_loginFragment_to_registerFragment" app:destination="@id/registerFragment" />
+    </fragment>
+    <fragment android:id="@+id/registerFragment" android:name="com.skillsharing.app.ui.RegisterFragment" android:label="Create account" />
+    <fragment android:id="@+id/feedFragment" android:name="com.skillsharing.app.ui.FeedFragment" android:label="Skill Sharing" />
+    <fragment android:id="@+id/createSkillFragment" android:name="com.skillsharing.app.ui.CreateSkillFragment" android:label="Add skill" />
+    <fragment android:id="@+id/mySkillsFragment" android:name="com.skillsharing.app.ui.MySkillsFragment" android:label="My skills" />
+    <fragment android:id="@+id/changePasswordFragment" android:name="com.skillsharing.app.ui.ChangePasswordFragment" android:label="Change password" />
+</navigation>

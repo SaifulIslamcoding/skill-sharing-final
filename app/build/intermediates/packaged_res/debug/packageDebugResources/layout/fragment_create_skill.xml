@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/food_cream">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Share what you know" android:textColor="@color/food_text" android:textSize="23sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Add a cover image and explain the skill you want to share." android:textColor="@color/food_text" />
+        <ImageView android:id="@+id/cover_preview" android:layout_width="match_parent" android:layout_height="190dp" android:layout_marginTop="18dp" android:background="@drawable/bg_photo_placeholder" android:contentDescription="Selected cover image" android:padding="32dp" android:scaleType="centerCrop" android:src="@android:drawable/ic_menu_report_image" />
+        <TextView android:id="@+id/cover_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="One cover image is required" android:textColor="@color/food_text" android:textSize="12sp" />
+        <com.google.android.material.button.MaterialButton android:textColor="@android:color/white" android:backgroundTint="@color/food_primary" android:id="@+id/choose_cover_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Choose cover image" />
+        <com.google.android.material.textfield.TextInputLayout app:hintTextColor="@color/food_text" android:id="@+id/skill_title_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Skill title">
+            <com.google.android.material.textfield.TextInputEditText android:textColor="@color/food_text" android:textColorHint="@color/food_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLength="60" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout app:hintTextColor="@color/food_text" android:id="@+id/category_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Category (e.g. Programming, Design, Language)">
+            <com.google.android.material.textfield.TextInputEditText android:textColor="@color/food_text" android:textColorHint="@color/food_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLength="30" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your skill level" android:textColor="@color/food_text" android:textStyle="bold" />
+            <RatingBar android:id="@+id/level_bar" style="?android:attr/ratingBarStyle" android:isIndicator="false" android:clickable="true" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:numStars="5" android:stepSize="1" android:progressTint="@color/food_primary" />
+        </LinearLayout>
+        <TextView android:id="@+id/level_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/food_error" android:textSize="12sp" />
+        <com.google.android.material.textfield.TextInputLayout app:hintTextColor="@color/food_text" android:id="@+id/description_input" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Skill description" app:counterEnabled="true" app:counterMaxLength="1024">
+            <com.google.android.material.textfield.TextInputEditText android:textColor="@color/food_text" android:textColorHint="@color/food_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:inputType="textMultiLine|textCapSentences" android:maxLength="1024" android:minLines="4" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:id="@+id/message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="@color/food_error" android:visibility="gone" />
+        <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:layout_marginTop="12dp" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton android:textColor="@android:color/white" android:backgroundTint="@color/food_primary" android:id="@+id/post_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Share skill" />
+    </LinearLayout>
+</ScrollView>
