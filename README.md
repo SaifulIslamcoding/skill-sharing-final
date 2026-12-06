@@ -216,6 +216,6 @@ saifulislamakasg@gmail.com
 
 Saiful Islam  
 2320403 
-**[Course Name]**  
+Mobile app development 
 UNIVERSITY OF BRAHMANBARIA  
 **Year:** 2026
