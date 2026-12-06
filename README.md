@@ -209,14 +209,13 @@ This is a student project. Improvements and suggestions are welcome. Keep the fr
 For project questions or feedback, replace this placeholder with your contact information:
 
 ```text
-[Your email address]
+saifulislamakasg@gmail.com
 ```
 
 ## Author
 
-**[Your Name]**  
-**[Your Roll or Student ID]**  
+Saiful Islam  
+2320403 
 **[Course Name]**  
-*Department of [Department Name]*  
-*[Institution Name]*  
+UNIVERSITY OF BRAHMANBARIA  
 **Year:** 2026
